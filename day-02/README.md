@@ -1,10 +1,10 @@
 # Day 2: Networks: IP, ports, services
 
-What I built: ...
+What I built:  A Python port scanner (port_scan.py) that starts a temporary local HTTP server on 127.0.0.1:8000 and checks 9 common ports on localhost.
 
-What it printed: ...
+What it printed: Checked 9 common ports on 127.0.0.1, followed by OPEN 8000 http-alt and the note that port 8000 was open because the script started a web server there.
 
-What I learned: ...
+What I learned: IP addresses identify the host and ports identify services; only port 8000 (http-alt) was open during the scan because port_scan.py spun up a local server on it, and scanning should only target systems you own (like 127.0.0.1).
 
 ![output](output_day2.png)
 
