@@ -1,10 +1,10 @@
 # Day 5: File integrity checker
 
-What I built: ...
+What I built: A python file integrity monitoring script using SHA-256 hashing and JSO baselines to detect unauthorized files additions, deletions, and edits.
 
-What it printed: ...
+What it printed: : "Baseline saved for 3 files" along with "NEW backdoor.sh", "CHANGED config.txt", and 'DELETED old.txt".
 
-What I learned: ...
+What I learned: How cryptographic files hashing (Sha-256) creates unique digital fingerprints to verify file integrity and detect tampering.
 
 ![output](output_day5.png)
 
