@@ -1,10 +1,15 @@
 # Day 6: OWASP Top 10 and your lab
 
-What I built: ...
+What I built: A Python script (day-06/owasp_map.py) using Flask's test client to dynamically map application endpoints to critical OWASP Top 10 (2021) security risks.
 
-What it printed: ...
+What it printed: 200 /login → A03 Injection & A07 Identification Failures
+200 /search → A03 Injection (Reflected XSS)
+200 /comments → A03 Injection (Stored XSS)
+200 /admin → A01 Broken Access Control (No authorization check)
+200 / → A05 Security Misconfiguration
+Code Analysis → A02 Cryptographic Failures (plain passwords) & hardcoded secrets inside app.py.
 
-What I learned: ...
+What I learned: Automated auditing of code routes is highly effective.Features like unchecked input query parameters and missing admin validation are direct gateways to Injection and Access Control flaws (OWASP's highest priority risks).
 
 ![output](output_day6.png)
 
