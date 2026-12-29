@@ -1,10 +1,10 @@
 # Day 7: SQL injection and the fix
 
-What I built: ...
+What I built:  A python script (day-07/sqli.py) demonstrating a SQLite login system with both vulnerable (login_bad using f-string query formatting) and secure (login_good using parameterized queries) functions.
 
-What it printed: ...
+What it printed: Under the vulnerable implementation, using the input 'admin' -- bypassed the password check and successfully returned the 'admin' user. Under the secure implementation, the bypass failed, returning None as expected.
 
-What I learned: ...
+What I learned:  Concatenating raw user inputs directly into SQL queries makes applications vulnerable to SQL Injection (SQLi) because input can be parsed as executable code. Parameterized queries (using ? placeholders) safely treat input strictly as data, preventing SQLi attacks.
 
 ![output](output_day7.png)
 
