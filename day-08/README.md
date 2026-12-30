@@ -1,10 +1,14 @@
 # Day 8: XSS and output escaping
 
-What I built: ...
+What I built: A Python script (day-08/xss.py) demonstrating Cross-Site Scripting (XSS) vulnerabilities and how to prevent them using standard HTML escaping with Python's built-in html library.
 
-What it printed: ...
+What it printed: Unsafe HTML: Contains raw <script> tags that browsers would execute natively.
+Safe HTML: Safely encodes characters (e.g., < as &lt;, > as &gt;), rendering them as plain text instead of executable scripts.
+Security Advice: Suggested utilizing the Content-Security-Policy: default-src 'self' header as an extra layer of defense.
 
-What I learned: ...
+What I learned: Unsanitized user input allows attackers to inject malicious scripts (XSS).
+HTML Escaping is the fundamental defense, converting special syntax characters into safe HTML entities.
+Implementing defense-in-depth with Content Security Policy (CSP) headers significantly reduces the impact of any missed sanitization.
 
 ![output](output_day8.png)
 
