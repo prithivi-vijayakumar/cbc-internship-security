@@ -1,10 +1,10 @@
 # Day 9: Log analysis: spot a brute force
 
-What I built: ...
+What I built: A Python log parser (day-09/bruteforce.py) that extracts and tallies failed and successful SSH login attempts by IP address from data/auth.log.
 
-What it printed: ...
+What it printed: A Python log parser (day-09/bruteforce.py) that extracts and tallies failed and successful SSH login attempts by IP address from data/auth.log.
 
-What I learned: ...
+What I learned: How to easily detect brute-force activity by checking for a high volume of authentication failures from a single IP address with no matching successful logins.
 
 ![output](output_day9.png)
 
