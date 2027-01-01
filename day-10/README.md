@@ -1,10 +1,11 @@
 # Day 10: Secrets on GitHub
 
-What I built: ...
+What I built: A regex-based secret scanner (secret_scan.py) in day-10/ that flags hardcoded API keys, AWS credentials, and passwords in Python files, complete with a dummy sandbox (day-10/demo/) for testing.
 
-What it printed: ...
+What it printed: The secret scanner found three hardcoded credentials: an API key on line 2 and a simulated AWS access key on line 3 of day-10/demo/settings.py, along with a password on line 8 of practice-app/app.py.
 
-What I learned: ...
+What I learned: Environment Separation: Hardcoding API keys and passwords creates vulnerable points; secrets must be moved to environment variables (e.g., using .env files).
+Repository Security: Always add your config/secret files to .gitignore and run active scanning toolchains like gitleaks in CI/CD pipelines to prevent accidental leaks.
 
 ![output](output_day10.png)
 
